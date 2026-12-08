@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box
+}
+body {
+    padding: 12px;
+    background-color: #f1f5f9;
+    font-family: 'Inter', sans-serif;
+}
+.text {
+    margin-top: 18px;
+}
+.totalSpent {
+    font-weight: 700;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 150px;
+}
+.del-btn {
+    background-color: #2e2959;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+}
+.del-btn:hover {
+    cursor: pointer;
+    background-color: #3b3570;
+
+}
